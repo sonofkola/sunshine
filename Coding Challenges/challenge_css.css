@@ -1,0 +1,30 @@
+.head {
+    color: pink;
+    font-family: Tlou;
+    text-align: center;
+}
+
+@font-face {
+    font-family: Tlou;
+    src: url(Tlou.ttf);
+}
+
+.body {
+    color:pink;
+    background-image: url(200w.webp);
+    background-size: cover;
+    font-family: Tlou;
+    text-align: center;
+}
+
+.heart {
+    padding: 10px;
+    border: 5px solid pink;
+    border-radius: 2px;
+    font-family: inherit;
+    color: inherit;
+}
+
+.sunshine {
+    border-bottom: 5px solid pink;
+}
